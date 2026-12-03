@@ -11,17 +11,17 @@
 
 ![Vision-guided conveyor and suction handling workflow](assets/workflow.png)
 
-*Figure 1 from the related SPIE paper: detector development and selection feed a real-time handling workflow.*
+*Figure 1 from the related SPIE paper: detector training and selection are followed by real-time detection and robotic handling.*
 
 ## Overview
 
-AquaPick connects real-time RGB perception with robotic handling of deformable fillets for **individual quick freezing (IQF) preparation**. The research combines fillet-state recognition, multi-object tracking, conveyor-motion prediction, geometric camera-to-robot mapping, and suction-based manipulation.
+AquaPick uses camera images to guide a robot that picks and handles catfish fillets for **individual quick freezing (IQF) preparation**. It detects fillet conditions, tracks their movement on a conveyor, converts image locations into robot coordinates, and selects targets for suction handling.
 
 My contributions include dataset curation, detector evaluation, tracking, coordinate mapping, system integration, and physical validation at Michigan State University as part of a USDA-NIFA-AFRI research project.
 
-**Research status:** ongoing project with related SPIE/ASABE work and an AquaPick journal manuscript under review. The journal manuscript is not presented as accepted. The figures and detailed quantitative tables below document the **related SPIE gantry study**, not the later delta-arm or journal experiments.
+**Research status:** ongoing project, with related SPIE and ASABE papers and an AquaPick journal manuscript under review. The figures and detailed results below are from the **SPIE gantry study**. Later delta-arm experiments are described separately.
 
-## Perception-to-action pipeline
+## How the system works
 
 1. Acquire RGB conveyor images and classify fillet states.
 2. Detect **Aggregation, Fold, Unfold, and Unfold-Aggregation**.
@@ -51,7 +51,7 @@ My contributions include dataset curation, detector evaluation, tracking, coordi
 
 ## Reported SPIE experiments
 
-These values come from the supplied SPIE paper and have not been independently rerun for this repository. Detection benchmarks and physical handling trials measure different parts of the system.
+The results below are from the SPIE paper. Detection benchmarks and physical handling trials measure different parts of the system.
 
 ### Detector comparison
 
@@ -82,7 +82,7 @@ The 50 logged aggregation trials include one without a definite final Y/N label;
 
 ## Current research direction
 
-The broader AquaPick effort extends toward delta-arm picking, transfer, and reorientation. The updated CV describes physical evaluation on **280 fillets** for the broader project. That count belongs to the later project scope and is not the denominator for the preliminary SPIE fold/aggregation results above. No later throughput figure is substituted into those experiments.
+The broader AquaPick effort extends toward delta-arm picking, transfer, and reorientation. The updated CV describes physical evaluation on **280 fillets** for the broader project. Those 280 fillets belong to the later experiments; the SPIE fold and aggregation trials above use their own sample counts.
 
 ## Limitations
 
@@ -94,10 +94,10 @@ The reported gantry trials are preliminary laboratory experiments. Wet surfaces,
 
 ## Related work and attribution
 
-- Mehedi Hasan, Yi Jing, Yuzhen Lu, and Wenbo Liu. *Real-time vision-guided catfish fillet recognition and suction handling for automated individual quick freezing preparation*. Related SPIE work, 2026. [DOI](https://doi.org/10.1117/12.3095045). Author order here follows the supplied paper.
+- Mehedi Hasan, Yi Jing, Yuzhen Lu, and Wenbo Liu. *Real-time vision-guided catfish fillet recognition and suction handling for automated individual quick freezing preparation*. Related SPIE work, 2026. [DOI](https://doi.org/10.1117/12.3095045). 
 - *A Machine Vision System for Online Detection of Catfish Fillets Towards Automated Preparation for Individual Quick Freezing*. ASABE, 2025. [DOI](https://doi.org/10.13031/aim.202500466).
 - *AquaPick: Intelligent Vision-Guided Robotic Handling of Deformable Fish Fillets for Automated IQF Processing*. Journal manuscript under review, 2026.
 
-Figures are credited to the authors of the related SPIE paper; see [figure provenance](assets/README.md). The SPIE publisher proof itself is not redistributed in this repository.
+Figures are credited to the authors of the related SPIE paper; see [figure provenance](assets/README.md). The SPIE paper is available through the publisher.
 
 [Research profile](https://github.com/mhasan96) · [Website](https://sites.google.com/view/i-am-mehedi) · [Contact](mailto:hasanme1@msu.edu)
