@@ -5,13 +5,13 @@
 
 **Machine vision · Tracking · Camera-to-robot mapping · Suction manipulation**
 
-[Related SPIE paper](https://doi.org/10.1117/12.3095045) · [Related ASABE paper](https://doi.org/10.13031/aim.202500466) · [Results](#reported-spie-experiments) · [Code availability](#code-availability)
+[Related SPIE paper](https://doi.org/10.1117/12.3095045) · [Related ASABE paper](https://doi.org/10.13031/aim.202500466) · [Results](#spie-experiments) · [Code availability](#code-availability)
 
 </div>
 
 ![Vision-guided conveyor and suction handling workflow](assets/workflow.png)
 
-*Figure 1 from the related SPIE paper: detector training and selection are followed by real-time detection and robotic handling.*
+*Detection, tracking, and robotic suction handling.*
 
 ## Overview
 
@@ -34,11 +34,11 @@ My contributions include dataset curation, detector evaluation, tracking, coordi
 <img src="assets/experimental-setup.png" width="300" alt="Experimental conveyor, overhead camera, and suction system">
 </p>
 
-*Figure 2: the related SPIE experimental setup uses a three-axis gantry and suction end-effector. Later delta-arm work is a separate development.*
+*Three-axis gantry, conveyor, overhead camera, and suction end-effector.*
 
 ## Dataset and detector protocol
 
-| Item | Reported setting |
+| Item | Setting |
 | --- | --- |
 | Dataset | 3,400 images; 21,424 annotated instances |
 | Classes | Four operational fillet states |
@@ -47,11 +47,11 @@ My contributions include dataset curation, detector evaluation, tracking, coordi
 | Models | YOLOv11s, YOLOv12s, YOLOv26s |
 | Input size | 640 × 640 |
 | Training | AdamW; initial LR 0.001; cosine decay; 100 epochs; batch size 16 |
-| Conveyor speed | 14 cm/s in the reported setup |
+| Conveyor speed | 14 cm/s in the experimental setup |
 
-## Reported SPIE experiments
+## SPIE experiments
 
-The results below are from the SPIE paper. Detection benchmarks and physical handling trials measure different parts of the system.
+The gantry experiments evaluate detection accuracy and physical handling separately.
 
 ### Detector comparison
 
@@ -63,11 +63,11 @@ The results below are from the SPIE paper. Detection benchmarks and physical han
 
 ![Example fillet-state detections on conveyor imagery](assets/detections.png)
 
-*Figure 9: representative detections from the related SPIE study.*
+*Examples of the four fillet conditions detected on the conveyor.*
 
 ### Physical handling
 
-| Trial outcome | Reported result |
+| Trial outcome | Result |
 | --- | ---: |
 | Final fold-handling success | 44 / 50 = 88.0% |
 | Mean fold processing time | 12.02 ± 0.57 s over 49 timed trials |
@@ -86,11 +86,11 @@ The broader AquaPick effort extends toward delta-arm picking, transfer, and reor
 
 ## Limitations
 
-The reported gantry trials are preliminary laboratory experiments. Wet surfaces, deformability, occlusion, lighting changes, vacuum sealing, and evolving pile geometry affect reliability. Bounding-box centers are not always suitable suction contact points. ROI-based mapping is sensitive to camera and belt movement, and plant-scale performance is not established by the laboratory trials.
+The gantry trials are preliminary laboratory experiments. Wet surfaces, deformability, occlusion, lighting changes, vacuum sealing, and evolving pile geometry affect reliability. Bounding-box centers are not always suitable suction contact points. ROI-based mapping is sensitive to camera and belt movement, and plant-scale performance is not established by the laboratory trials.
 
 ## Code availability
 
-**Code will be available upon acceptance of the AquaPick journal paper.** This repository currently contains the project description, figures, and experiment summaries; control software, model weights, datasets, and hardware integration code are not released here.
+**Code will be available upon acceptance of the AquaPick journal paper.** Control software, model weights, and integration details will accompany the release.
 
 ## Related work and attribution
 
@@ -98,6 +98,6 @@ The reported gantry trials are preliminary laboratory experiments. Wet surfaces,
 - *A Machine Vision System for Online Detection of Catfish Fillets Towards Automated Preparation for Individual Quick Freezing*. ASABE, 2025. [DOI](https://doi.org/10.13031/aim.202500466).
 - *AquaPick: Intelligent Vision-Guided Robotic Handling of Deformable Fish Fillets for Automated IQF Processing*. Journal manuscript under review, 2026.
 
-Figures are credited to the authors of the related SPIE paper; see [figure provenance](assets/README.md). The SPIE paper is available through the publisher.
+See the [figure overview](assets/README.md) for the workflow and experimental setup.
 
 [Research profile](https://github.com/mhasan96) · [Website](https://sites.google.com/view/i-am-mehedi) · [Contact](mailto:hasanme1@msu.edu)

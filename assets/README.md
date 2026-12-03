@@ -1,12 +1,8 @@
-# Figure sources
+# Figures
 
-Figures are taken from the corresponding paper without changing the results or graphical content. The project README provides captions and context.
-
-| Asset | Original figure | Source document |
-| --- | --- | --- |
-| `workflow.png` | Figure 1, page 3 | `2026SPIE_MH.pdf` |
-| `experimental-setup.png` | Figure 2, page 4 | `2026SPIE_MH.pdf` |
-| `detections.png` | Figure 9, page 11 | `2026SPIE_MH.pdf` |
-| `handling-sequence.png` | Figure 13, page 14 | `2026SPIE_MH.pdf` |
-
-Figures are credited to the paper's authors. Datasets and models remain subject to their original licenses.
+| Image | Description |
+| --- | --- |
+| [workflow.png](workflow.png) | Detection, tracking, and suction-handling workflow. |
+| [experimental-setup.png](experimental-setup.png) | Gantry, conveyor, camera, and suction end-effector. |
+| [detections.png](detections.png) | Examples of fillet-state detections. |
+| [handling-sequence.png](handling-sequence.png) | Suction approach, engagement, and transfer. |
